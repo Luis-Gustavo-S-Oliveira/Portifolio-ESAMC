@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Luis Gustavo Portifolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="cabecalho">
+        <h1 class="titulocabecalho">Portifolio Luis Gustavo</h1>
+
+
+
+        <a class="atalhos" href="#inicio">Início</a>
+        <a class="atalhos" href="#Sobre">Sobre</a>
+        <a class="atalhos" href="#Projetos">Projetos</a>
+        <a class="atalhos" href="#Contato">Contato</a>
+
+
+    </div>
+
+    <div id="corpo">
+        <h2>início</h2>
+        <p> ola, sou o Luis Gustavo, e atualmente estou estudando engennharia da computação pela Esamc campinas </p>
+    </div>
+
+
+    <div id="corpo">
+        <h2>Sobre Mim</h2>
+        <p>Sou um desenvolvedor apaixonado por tecnologia, sempre em busca de novos desafios e aprendizados. Tenho experiência com Java, Spring Boot, e também com HTML, CSS e JavaScript, além do conhecimento com o banco de dados relacional PostgreSQL.</p>
+    </div>
+
+    <div id="Projetos">
+        <h2> Projetos </h2>
+
+        <div class="cards-projetos">
+
+            <div class="card">
+                <h3>RESTfulAPI-Manager-Task</h3>
+                <p>Nesse projeto eu faço uma RESTfulAPI-Manager-Task com integração com o banco de dados H2</p>
+                <a href="https://github.com/Luis-Gustavo-S-Oliveira/RESTfulAPI-Manager-Task" target="_blank">Ver no GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>Sudoku</h3>
+                <p>Nesse projeto eu irei fazer o jogo Sudoku utilizando o java, e alem disso irei utilizar Interface Gráfica do Usuário (Graphical User Interface)</p>
+                <a href="https://github.com/Luis-Gustavo-S-Oliveira/Sudoku" target="_blank">Ver no GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>Banco-Digital-Java</h3>
+                <p>utilizando os conceitos de POO e Java para criar um banco digital. O contexto bancário será explorado para explorar os pilares da orientação a objetos</p>
+                <a href="https://github.com/Luis-Gustavo-S-Oliveira/Banco-Digital-Java" target="_blank">Ver no GitHub</a>
+            </div>
+
+            <div class="card">
+                <h3>Banco-de-dados-livraria</h3>
+                <p>Projeto da criação de um bando de dados de uma livraria simples atraves do PostgreSQL</p>
+                <a href="https://github.com/Luis-Gustavo-S-Oliveira/Banco-Digital-Java" target="_blank">Ver no GitHub</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="Contato">
+        <h2>Contato</h2>
+
+        <form id="formContato">
+
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" placeholder="Seu nome"><br><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" placeholder="Seu e-mail"><br><br>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea><br><br>
+
+            <button type="submit" id="btnEnviar">Enviar</button>
+        </form>
+
+        <button id="btnTopo">voltar ao topo</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

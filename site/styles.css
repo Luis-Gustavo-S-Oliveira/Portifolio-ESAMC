@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(208, 227, 252);
+}
+
+.title {
+    color: #5C6AC4;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}
+
+.atalhos {
+    margin-top: 30px;
+    text-decoration-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+}
+
+.titulocabecalho {
+    color: rgb(255, 255, 255);
+}
+
+#corpo {
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: rgb(248, 249, 252);
+    padding: 20px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#Projetos {
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: rgb(248, 249, 252);
+    padding: 20px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#Contato {
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: rgb(248, 249, 252);
+    padding: 20px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.cards-projetos {
+    display: flex;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+    margin-left: 30px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card a {
+    color: blue;
+    font-weight: bold;
+}
+
+#formContato {
+    max-width: 400px;
+    padding: 15px;
+}
+
+#formContato input,
+#formContato textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#btnEnviar {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background-color: blue;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#btnEnviar:hover {
+    background-color: rgb(21, 223, 129);
+}
+
+#btnTopo {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px;
+    font-size: 18px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnTopo:hover {
+    background: #333;
+}
